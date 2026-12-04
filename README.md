@@ -1,0 +1,37 @@
+# 一休宗純 陳甫謝像賛
+
+一休宗純　室町（日本）
+
+この作品の、パブリックドメインの画像を集めたものです。書のお手本として見たり、臨書や研究に使ったりできます。
+
+## 画像
+
+| ファイル | 説明 | 作者・所蔵 | 権利 | 出典 |
+|---|---|---|---|---|
+| [images/01.jpg](images/01.jpg) |  | Ikkyū Sōjun | Public domain | [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ikky%C5%AB_S%C5%8Djun_%E4%B8%80%E4%BC%91%E5%AE%97%E7%B4%94_-_Inscription_on_the_anonymous_painting_of_Chen_Puxie_-_2021.398.10_-_Metropolitan_Museum_of_Art.jpg) |
+
+- `images/` は元の画像の解像度のままです。台・色見本・定規の写った撮影は作品の部分を切り抜き、meta.json の rect に元の画像のどこかを書いています。`thumbs/` は幅 500px のサムネイルです。
+
+## 法帖・書跡の面 (books/)
+
+所蔵館の公開した画像 (PDF・写真) の面から、作品の部分を切り抜いて向きを立てたものです。meta.json の rect は元の面 (原寸) のどこを切り抜いたか、rotate は切り抜いたあとに回した向き (時計回りの度数) です。
+
+| フォルダ | 本 | 面数 | 出典・権利 |
+|---|---|---|---|
+| [books/cm-w278/](books/cm-w278/) | 一休宗純 陳甫謝像賛 (Wikimedia Commons) | 1 | [Wikimedia Commons 「Ikkyū Sōjun 一休宗純 - Inscription on the anonymous painting of Chen Puxie - 2021.398.10 - Metropolitan M](https://commons.wikimedia.org/wiki/File:Ikky%C5%AB_S%C5%8Djun_%E4%B8%80%E4%BC%91%E5%AE%97%E7%B4%94_-_Inscription_on_the_anonymous_painting_of_Chen_Puxie_-_2021.398.10_-_Metropolitan_Museum_of_Art.jpg) |
+
+- `books/<名前>/images/` は元の面の原寸から切り抜いたもの (縮めていません)、`thumbs/` は幅 500px のサムネイルです。
+
+- `meta.json` に、画像ごとの出典・作者・権利・元の画像の URL をまとめています。
+
+## 権利
+
+画像は、出典のページでパブリックドメイン (または CC0) とされているものだけです。
+このリポジトリは [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/deed.ja) です (LICENSE)。
+使うときに「墨海」と、画像の所蔵先・出典を書いていただけると助かります。
+
+## 誤りを見つけたら
+
+別の作品の画像が入っている、字の読みや枠がずれている、権利の表示が違う、などに気づいたら、issue で知らせてください。
+
+ほかの作品の画像は [github.com/boku-kai](https://github.com/boku-kai) にあります。
